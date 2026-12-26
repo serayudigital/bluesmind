@@ -1,0 +1,14 @@
+{
+  "layer": "seo",
+  "question": "How is this account found when timelines are chosen?",
+  "rules": [
+    "Custom feeds are the shelves; write posts that belong on a named shelf",
+    "Search words in plain language, in the post, not stuffed hashtags",
+    "A domain handle is a verifiable name readers can type and trust",
+    "Starter packs are discovery with a promise; keep the promise exact"
+  ],
+  "signals": [
+    "follows arriving after feed or starter pack mentions",
+    "search terms readers quote back in replies"
+  ]
+}

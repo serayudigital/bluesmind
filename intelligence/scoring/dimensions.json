@@ -1,0 +1,202 @@
+{
+  "dimensions": [
+    {
+      "components": [
+        {
+          "criterion": "The first line carries the post with no warm-up.",
+          "id": "first_line",
+          "weight": 35
+        },
+        {
+          "criterion": "One idea per post; a thread earns each next post.",
+          "id": "one_idea",
+          "weight": 25
+        },
+        {
+          "criterion": "Concrete nouns and counted numbers, not abstractions.",
+          "id": "concrete",
+          "weight": 20
+        },
+        {
+          "criterion": "Inside 300 characters with room to breathe.",
+          "id": "brevity_300",
+          "weight": 20
+        }
+      ],
+      "id": "clarity",
+      "name": "Clarity",
+      "summary": "One idea, landed inside 300 characters.",
+      "weight": 16
+    },
+    {
+      "components": [
+        {
+          "criterion": "One reply a reader can give from experience.",
+          "id": "reply_invite",
+          "weight": 30
+        },
+        {
+          "criterion": "Answering costs seconds, not an essay.",
+          "id": "reply_ease",
+          "weight": 25
+        },
+        {
+          "criterion": "The post gives before it asks.",
+          "id": "generosity",
+          "weight": 25
+        },
+        {
+          "criterion": "Each thread post makes sense quoted alone.",
+          "id": "thread_coherence",
+          "weight": 20
+        }
+      ],
+      "id": "conversation",
+      "name": "Conversation",
+      "summary": "Replies are the currency; the post invites real ones.",
+      "weight": 18
+    },
+    {
+      "components": [
+        {
+          "criterion": "The post belongs in a named custom feed's promise.",
+          "id": "feed_fit",
+          "weight": 30
+        },
+        {
+          "criterion": "Words a reader would search are present, plainly.",
+          "id": "search_words",
+          "weight": 25
+        },
+        {
+          "criterion": "Quotes and links carry context and credit.",
+          "id": "quote_context",
+          "weight": 25
+        },
+        {
+          "criterion": "At most a couple of hashtags a feed actually uses.",
+          "id": "hashtag_restraint",
+          "weight": 20
+        }
+      ],
+      "id": "discovery",
+      "name": "Discovery",
+      "summary": "Found by chosen feeds and search, not one algorithm.",
+      "weight": 16
+    },
+    {
+      "components": [
+        {
+          "criterion": "Written for a named niche, in its language.",
+          "id": "niche_fit",
+          "weight": 30
+        },
+        {
+          "criterion": "People quoted, listed or packed are credited and consented.",
+          "id": "credit",
+          "weight": 25
+        },
+        {
+          "criterion": "A newcomer could reply without feeling tested.",
+          "id": "welcome",
+          "weight": 25
+        },
+        {
+          "criterion": "Starter packs and lists promise only what they hold.",
+          "id": "starterpack_honesty",
+          "weight": 20
+        }
+      ],
+      "id": "community",
+      "name": "Community",
+      "summary": "A warm niche citizen, not a broadcast tower.",
+      "weight": 16
+    },
+    {
+      "components": [
+        {
+          "criterion": "Reply controls, hide, mute, block and lists chosen on purpose.",
+          "id": "moderation_tools",
+          "weight": 30
+        },
+        {
+          "criterion": "Password and app-password requests refused and warned by name.",
+          "id": "scam_defence",
+          "weight": 25
+        },
+        {
+          "criterion": "Domain handle and pinned proof make the real account findable.",
+          "id": "impersonation",
+          "weight": 25
+        },
+        {
+          "criterion": "Faces, screenshots and inclusions have consent on record.",
+          "id": "consent_people",
+          "weight": 20
+        }
+      ],
+      "id": "safety",
+      "name": "Safety",
+      "summary": "Moderation tools used deliberately, scams named.",
+      "weight": 14
+    },
+    {
+      "components": [
+        {
+          "criterion": "Sounds like the people in voice.md, not an announcement.",
+          "id": "voice",
+          "weight": 35
+        },
+        {
+          "criterion": "A detail only this account would include.",
+          "id": "recognizability",
+          "weight": 25
+        },
+        {
+          "criterion": "Profile, posts and starter pack tell one story.",
+          "id": "consistency",
+          "weight": 20
+        },
+        {
+          "criterion": "Value first; help even when nothing is sold.",
+          "id": "restraint",
+          "weight": 20
+        }
+      ],
+      "id": "brand",
+      "name": "Brand",
+      "summary": "Sounds like this account, every surface.",
+      "weight": 10
+    },
+    {
+      "components": [
+        {
+          "criterion": "What is offered, for whom, at what honest price or effort.",
+          "id": "offer_clarity",
+          "weight": 35
+        },
+        {
+          "criterion": "The free rhythm stays whole; offers are additional.",
+          "id": "free_line",
+          "weight": 25
+        },
+        {
+          "criterion": "One clear next step, no dark patterns.",
+          "id": "path",
+          "weight": 20
+        },
+        {
+          "criterion": "Support and refund paths staffed by a reachable person.",
+          "id": "support",
+          "weight": 20
+        }
+      ],
+      "id": "conversion",
+      "name": "Conversion",
+      "summary": "Offers are honest invitations with a kept free line.",
+      "weight": 10
+    }
+  ],
+  "note": "Weights sum to 100 across dimensions and inside each dimension. Scores estimate quality against written criteria; they do not predict likes, reposts or growth.",
+  "version": 1
+}

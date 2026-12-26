@@ -1,0 +1,25 @@
+{
+  "author": {
+    "name": "Serayu Digital",
+    "url": "https://github.com/serayudigital"
+  },
+  "description": "Bluesky intelligence and agent skills for Claude: a brand-memory-backed orchestrator, seven-dimension scoring for clarity, conversation, discovery, community and safety, posts, threads, custom feeds, starter packs, and a quality control pipeline that runs before anything ships.",
+  "homepage": "https://github.com/serayudigital/bluesmind",
+  "keywords": [
+    "bluesky",
+    "post",
+    "thread",
+    "custom-feed",
+    "starter-pack",
+    "labeler",
+    "moderation",
+    "creator",
+    "scoring",
+    "brand",
+    "safety"
+  ],
+  "license": "MIT",
+  "name": "bluesmind",
+  "repository": "https://github.com/serayudigital/bluesmind",
+  "version": "1.0.0"
+}

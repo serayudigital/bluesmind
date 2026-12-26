@@ -1,0 +1,17 @@
+{
+  "families": [
+    "plain-observation",
+    "question",
+    "number",
+    "confession",
+    "link-with-context"
+  ],
+  "layer": "hooks",
+  "question": "What must the first line carry inside 300 characters?",
+  "rules": [
+    "The idea itself, not an announcement of it",
+    "Readable in one glance in a fast chronological feed",
+    "A promise this post or thread actually pays",
+    "No clickbait the payoff cannot cash"
+  ]
+}

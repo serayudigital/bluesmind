@@ -1,0 +1,15 @@
+{
+  "layer": "retention",
+  "question": "Why do readers keep this account in their feeds week after week?",
+  "rules": [
+    "Retention here is conversation: replies, not only likes",
+    "A rhythm readers can predict without being spammed",
+    "Starter pack follows are borrowed trust; repay with the promised posts",
+    "Mute is silent feedback; count it by hand and believe it"
+  ],
+  "signals": [
+    "replies per post, by type",
+    "unfollows after starter pack joins, counted by hand",
+    "quotes with context versus bare reposts"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "layer": "trends",
+  "question": "Which signals can a team observe by hand, without scraping?",
+  "rules": [
+    "Observe your own feeds and replies; never scrape or harvest handles",
+    "A trend is worth joining only inside your pillars and voice",
+    "Decay is real in a chronological feed; late and forced reads as forced",
+    "Count by hand, date the observation, distrust single sightings"
+  ],
+  "signals": [
+    "topics recurring in your pinned custom feeds",
+    "questions newcomers ask in replies",
+    "starter packs being shared in your niche"
+  ]
+}
